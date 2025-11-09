@@ -8,3 +8,6 @@ passlib==1.7.4
 bcrypt==4.3.0
 python-multipart==0.0.20
 sqlalchemy==2.0.44
+pydantic[email]
+celery==5.3.6
+redis==5.0.4
