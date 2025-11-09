@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.log
+*.sqlite3
+*.env
+*.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist/
+build/
+
+# Editor and IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+*.pid
+*.swp
+**/tmp/
+**/data/
+
+# Celery
+celerybeat-schedule
+*.db
+*.bak
+
+# Logs
+logs/
+*.log
+
+# Testing / Coverage
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
+
+# Secrets / config
+.env
+.env.*
