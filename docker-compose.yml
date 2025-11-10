@@ -13,8 +13,6 @@ services:
     #   - .env
     depends_on:
       - db
-    environment:
-      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/fastapi_db
     networks:
       - fastapi_network
 
@@ -66,10 +64,8 @@ services:
     networks:
       - fastapi_network
 
-
 volumes:
   postgres_data:
-
 
 networks:
   fastapi_network:
